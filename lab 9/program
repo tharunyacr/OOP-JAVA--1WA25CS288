@@ -1,0 +1,7 @@
+Develop a Java program to simulate an Online Examination Result System using Enumerations and Autoboxing.
+Create an enumeration Result with values PASS, FAIL, and ABSENT. 
+Create a class Student with members USN, Name, Marks, and Result Status.
+Accept the marks from the user and determine the result status based on the following criteria:
+Marks ≥ 40 – PASS, Marks < 40 – FAIL, and Marks = -1 – ABSENT. 
+Store marks using wrapper objects and demonstrate autoboxing and unboxing
+while calculating and displaying the result.
