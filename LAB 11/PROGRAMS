@@ -1,0 +1,9 @@
+a) Develop a Java program to simulate a Bus Route Management System using a LinkedList.
+Use the LinkedList collection to maintain the sequence of bus stops in a route. 
+Implement operations to add new bus stops at the beginning, end, or a specified position in the route, remove a bus stop based on the stop name or position, 
+search for a particular bus stop, and display the complete list of bus stops in the order of the route.
+Display appropriate messages for successful addition, deletion, or when a specified bus stop is not found. 
+
+b) Develop a Java program to simulate a College Placement Registration System. Create a class Student with members USN, Name, Branch, and CGPA. 
+Store all student records in an ArrayList and maintain a HashMap with USN as the key and the corresponding Student object as the value
+. Implement operations to register students, search by USN, remove records, and display all registered students using an Iterator. 
