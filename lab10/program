@@ -1,0 +1,7 @@
+Develop a Java program to simulate a Hospital Patient Record System using Generics. 
+Create a generic class PatientRecord<T1, T2> where T1 represents the Patient ID and T2 represents the Doctor Assigned. 
+Include methods addRecord(T1 patientID, T2 doctorAssigned) to store patient details and displayRecord() to display the stored records. 
+In the main method, use BufferedReader to accept input from the user. 
+Demonstrate the generic class by creating a PatientRecord<String, String> object to store an alphanumeric Patient ID and Doctor Name,
+and a PatientRecord<String, String> object to store a numeric Patient ID entered as a string and Doctor Name. Store the entered details using the generic methods 
+and display all patient records
