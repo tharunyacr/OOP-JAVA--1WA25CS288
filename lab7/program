@@ -1,0 +1,12 @@
+Develop a Java program to accept a student's email address and perform the following string operations: 
+1. Determine and display the length of the email address.
+2. Extract and display the username (the part of the email address before the @ symbol). 
+3. Extract and display the domain name (the part of the email address after the @ symbol) and 
+compare it with the valid domain "bmsce.ac.in" to verify whether the email belongs to the institution.
+4. Convert the complete email address to lowercase and display the modified string. 
+5. Check whether the email address starts with a given prefix (such as a student registration number) and display an appropriate message.
+6. Check whether the email address ends with the valid domain "bmsce.ac.in" and display the result. 
+7. Replace the domain "bmsce.ac.in" with "cse.bmsce.ac.in" and display the updated email address. 
+8. Check whether the email address contains a specific character or sequence (such as "cse" or "2025") and display the result. 
+9. Remove any leading or trailing spaces in the entered email address and display the trimmed email using an appropriate string method. 
+10. Compare two email addresses entered by the user and display whether they are identical, ignoring case differences. 
